@@ -684,36 +684,35 @@ if (jQuery('.pbmit-element-viewtype-masonry').length > 0) {
 // });
 
 jQuery(window).on('scroll', function() {
-    const $stickyHeader = jQuery('.sticky-header');
-    const isScrolled = jQuery(this).scrollTop() > 50;
+                const $stickyHeader = jQuery('.sticky-header');
+                const isScrolled = jQuery(this).scrollTop() > 50;
 
-    if (isScrolled && !$stickyHeader.hasClass('is-visible')) {
-        $stickyHeader
-            .addClass('is-visible')
-            .css({
-                "position": "fixed",
-                "top": "0",
-                "left": "0",
-                "right": "0",
-                "z-index": "999",
-                "background": "#fff",
-                "margin": "0",
-                "width": "100%",
-                "box-shadow": "0 4px 12px rgba(0, 0, 0, 0.25)"
-            })
-            .fadeIn(200);
+                if (isScrolled && !$stickyHeader.hasClass('is-visible')) {
+                    $stickyHeader
+                        .addClass('is-visible')
+                        .css({
+                            "position": "fixed",
+                            "top": "0",
+                            "left": "0",
+                            "right": "0",
+                            "z-index": "999",
+                            "background": "#000000",
+                            "margin": "0",
+                            "width": "100%",
+                            "box-shadow": "0 4px 12px rgba(0, 0, 0, 0.25)"
+                        })
+                        .fadeIn(200);
 
-        $stickyHeader.find('.pbmit-header-content').css({
-            'background-color': '#fff',
-            'padding': '0 10px'
-        });
-        $stickyHeader.find('.site-navigation ul.navigation > li > a').css('color', '#000000');
-        $stickyHeader.find('.site-branding .pbmit-bottom-left-corner').addClass('force-bottom');
-        $stickyHeader.find('.pbmit-main-header-area > .container-fluid').css('padding', '0');
-    } 
-    else if (!isScrolled && $stickyHeader.hasClass('is-visible')) {
-        $stickyHeader
-            .removeClass('is-visible')
-            .fadeOut(200);
-    }
-});
+                    $stickyHeader.find('.pbmit-header-content').css({
+                        'background-color': '#000000',
+                        'padding': '0 10px'
+                    });
+                    $stickyHeader.find('.site-navigation ul.navigation > li > a').css('color', '#fff');
+                    $stickyHeader.find('.site-branding .pbmit-bottom-left-corner').addClass('force-bottom');
+                    $stickyHeader.find('.pbmit-main-header-area > .container-fluid').css('padding', '0');
+                } else if (!isScrolled && $stickyHeader.hasClass('is-visible')) {
+                    $stickyHeader
+                        .removeClass('is-visible')
+                        .fadeOut(200);
+                }
+            });

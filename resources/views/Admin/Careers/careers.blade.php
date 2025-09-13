@@ -1,5 +1,5 @@
 @section('meta_title')
-    Careers | Furnish My Nest
+    Careers | COMMUNIQUE INDIA
 @endsection
 @extends('Admin.Layouts.layout')
 @section('content')

@@ -1,5 +1,5 @@
 @section('meta_title')
-    Category | Furnish My Nest
+    Category | COMMUNIQUE INDIA
 @endsection
 @extends('Admin.Layouts.layout')
 @section('content')

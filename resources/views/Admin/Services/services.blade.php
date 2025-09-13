@@ -1,4 +1,4 @@
-@section('meta_title') Services | Furnish My Nest  @endsection
+@section('meta_title') Services | COMMUNIQUE INDIA  @endsection
 @extends('Admin.Layouts.layout')
 @section('content')
 <div class="content-page">

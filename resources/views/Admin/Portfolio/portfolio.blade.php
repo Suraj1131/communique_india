@@ -1,5 +1,5 @@
 @section('meta_title')
-    Portfolio | Furnish My Nest
+    Portfolio | COMMUNIQUE INDIA
 @endsection
 @extends('Admin.Layouts.layout')
 @section('content')

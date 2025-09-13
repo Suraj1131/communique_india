@@ -6,7 +6,7 @@
 
     <div style="width: 100%; display: block; margin-bottom: 10px;">
         <div style="font-size: 25px;color: #000;font-weight: 900;">
-            <p>Furnish My Nest Change Password</p>
+            <p>COMMUNIQUE INDIA Change Password</p>
         </div>
     </div>
     <div style="width: 100%; margin-bottom: 30px;">

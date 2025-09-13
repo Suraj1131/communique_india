@@ -1,5 +1,5 @@
 @section('meta_title')
-    Legal Content | Furnish My Nest
+    Legal Content | COMMUNIQUE INDIA
 @endsection
 @extends('Admin.Layouts.layout')
 @section('content')

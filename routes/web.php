@@ -217,6 +217,19 @@ Route::fallback(function () {
     return redirect('admin/404');
 });
 
+// Route::view('/', 'Front.index');
+// Route::view('/about', 'Front.about');
+// Route::view('/terms-conditions', 'Front.terms-conditions');
+// Route::view('/privacy-policy', 'Front.privacy-policy');
+// Route::view('/contact', 'Front.contact');
+// Route::view('/blogs', 'Front.blogs');
+// Route::view('/blog-details', 'Front.blog-details');
+Route::view('/diversity', 'Front.diversity');
+Route::view('/cookie-policy', 'Front.cookie-policy');
+Route::view('/shipping-policy', 'Front.shipping-policy');
+Route::view('/cancellation-policy', 'Front.cancellation-policy');
+Route::view('/work-details', 'Front.work-details');
+
 // Front routes
 
 Route::controller(FrontHomeController::class)->group(function () {

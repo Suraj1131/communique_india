@@ -13759,7 +13759,7 @@ body {
 #sidebar-menu>ul>li>a:active,
 #sidebar-menu>ul>li>a:focus,
 #sidebar-menu>ul>li>a:hover {
-    color: #d2042d;
+    color: #00aeef;
     text-decoration: none
 }
 
@@ -13821,7 +13821,7 @@ body {
 }
 
 #sidebar-menu .menuitem-active>a {
-    color: #d2042d
+    color: #00aeef
 }
 
 #sidebar-menu .menuitem-active .active {
@@ -13839,7 +13839,7 @@ body {
 
 .nav-second-level li a:focus,
 .nav-second-level li a:hover {
-    color: #d2042d
+    color: #00aeef
 }
 
 .nav-second-level li.active>a {

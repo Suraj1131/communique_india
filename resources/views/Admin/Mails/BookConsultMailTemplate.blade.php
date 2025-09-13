@@ -135,7 +135,7 @@
 
         <p style="font-size: 15px; margin-top: 30px">
           Regards,<br />
-          <strong>Furnish My Nest</strong>
+          <strong>COMMUNIQUE INDIA</strong>
         </p>
       </div>
 

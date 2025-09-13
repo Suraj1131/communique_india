@@ -37,7 +37,7 @@
       data-aos-duration="1000">
       <h1 class="terms_heading">Terms and Conditions
       </h1>
-      <p class="terms_desc">Welcome to Furnish My Nest. These Terms and Conditions govern your use of our website and services. By accessing or using our website, you agree to be bound by these terms.</p>
+      <p class="terms_desc">Welcome to COMMUNIQUE INDIA. These Terms and Conditions govern your use of our website and services. By accessing or using our website, you agree to be bound by these terms.</p>
     </div>
 
     <div class="mb-3" data-aos="fade-down"
@@ -60,7 +60,7 @@
       data-aos-duration="1000">
       <h4 class="terms_heading">3.Intellectual Property  </h4>
       <ul class="custom-list">
-        <li>All content on this website (text, images, graphics, logos, etc.) is the property of Furnish My Nest and protected by copyright. You may not reuse or republish content without permission.</li>
+        <li>All content on this website (text, images, graphics, logos, etc.) is the property of COMMUNIQUE INDIA and protected by copyright. You may not reuse or republish content without permission.</li>
       </ul>
     </div>
     <div class="mb-3" data-aos="fade-down"

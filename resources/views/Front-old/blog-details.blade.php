@@ -146,7 +146,7 @@
 													</span>
 													<span class="pbmit-meta pbmit-meta-author">
 														<i class="pbmit-base-icon-user-3"></i>by
-														<a class="pbmit-author-link" href="#">Furnish My Nest</a>
+														<a class="pbmit-author-link" href="#">COMMUNIQUE INDIA</a>
 													</span>
 
 												</div>

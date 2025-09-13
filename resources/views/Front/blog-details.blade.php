@@ -22,7 +22,7 @@
 			.socialContainer {
 				width: 52px;
 				height: 52px;
-				background-color: #d2042d;
+				background-color: #00aeef;
 				display: flex;
 				align-items: center;
 				justify-content: center;

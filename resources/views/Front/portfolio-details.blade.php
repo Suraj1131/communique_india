@@ -1,5 +1,5 @@
 ﻿@section('meta-header')
-@section('title', !empty($portfolio_details->meta_title) ? $portfolio_details->meta_title : 'Furnish My Nest')
+@section('title', !empty($portfolio_details->meta_title) ? $portfolio_details->meta_title : 'COMMUNIQUE INDIA')
 @section('meta_keywords', !empty($portfolio_details->meta_keyword) ? $portfolio_details->meta_keyword : '')
 @section('meta_description', !empty($portfolio_details->meta_description) ? $portfolio_details->meta_description : '')
 

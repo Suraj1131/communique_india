@@ -27,7 +27,7 @@ INDEX:
      --pbmit-blackish-color: #000000;
 	 --pbmit-blackish-color-rgb: 64, 50, 38; 
      --pbmit-link-color-normal: #000000;
-     --pbmit-link-color-hover: #d2042d;
+     --pbmit-link-color-hover: #00aeef;
      --pbmit-global-color-rgb: 187, 154, 101;
      --pbmit-secondary-color-rgb: 64, 50, 38;
      --pbmit-responsive-breakpoint: 1200px;
@@ -265,7 +265,7 @@ INDEX:
      text-decoration: none !important;
 }
  a:focus, a:hover {
-     color: #d2042d !important;
+     color: #00aeef !important;
      text-decoration: none !important;
 }
  a.link-btn, .link-btn a{
@@ -306,7 +306,7 @@ INDEX:
     left: auto;
     width: 50px;
     height: 50px;
-    background-color: #d2042d;
+    background-color: #00aeef;
     color: var(--pbmit-white-color);
     top: 0;
     border-radius: 50%;
@@ -362,7 +362,7 @@ INDEX:
 	transform: translate3d(10px, 0, 0) rotateZ(45deg);
 }
 .pbmit-btn-outline{
-	color: #d2042d;
+	color: #00aeef;
 	background-color: transparent;
 	border: 1px solid rgba(var(--pbmit-blackish-color-rgb),.2);
 }
@@ -373,14 +373,14 @@ INDEX:
 	color: #000000;
 }
 .pbmit-btn-color-blackish .pbmit-btn:hover{
-	color: #d2042d;
+	color: #00aeef;
 }
 .pbmit-btn-global{
 	color: var(--pbmit-white-color);
-	background-color: #d2042d;
+	background-color: #00aeef;
 }
 .pbmit-btn-global:after{
-	color: #d2042d;
+	color: #00aeef;
 	background-color: var(--pbmit-white-color);
 }
 .pbmit-btn-global:hover{
@@ -388,7 +388,7 @@ INDEX:
 }
 .pbmit-btn-hover-white{
 	color: var(--pbmit-white-color);
-	background-color: #d2042d;
+	background-color: #00aeef;
 }
 .pbmit-btn-hover-white:hover{
 	color: #000000;
@@ -419,16 +419,17 @@ INDEX:
 /*----------------------------------------*/
 
 .pbmit-globalcolor{
-	color: #d2042d;
+	color: #00aeef;
 }
  body .pbmit-bg-color-global{
-     background-color: #d2042d;
+     background-color: #00aeef;
 }
  body .pbmit-bg-color-secondary{
      background-color: #000000;
 }
  body .pbmit-bg-color-light{
-     background-color: var(--pbmit-light-color);
+     background-color: #fff;
+     padding-bottom: 100px;
 }
  body .pbmit-bg-color-light-2{
 	background-color: var(--pbmit-light-color-2);
@@ -440,7 +441,7 @@ INDEX:
      background-color: #000000;
 }
  body .pbmit-color-global{
-     color: #d2042d;
+     color: #00aeef;
 }
 body .pbmit-color-blackish{
 	color: #000000;
@@ -706,7 +707,7 @@ body .pbmit-color-blackish{
      padding-bottom: 50px;
 }
  .swiper-pagination-bullet-active{
-	outline: 1px solid #d2042d;
+	outline: 1px solid #00aeef;
     outline-offset: 4px;
 }
  .swiper-button-next:after, .swiper-button-prev:after {
@@ -804,7 +805,7 @@ body .pbmit-color-blackish{
     transition: all .2s linear;
 }
 .pbmit-progress-wrap svg.pbmit-progress-circle path {
-    stroke: #d2042d;
+    stroke: #00aeef;
     stroke-width: 4;
     box-sizing: border-box;
     -webkit-transition: all .2s linear;
@@ -818,7 +819,7 @@ body .pbmit-color-blackish{
     text-align: center;
     line-height: 46px;
     font-size: 24px;
-    color: #d2042d;
+    color: #00aeef;
     left: 2px;
     top: 2px;
     height: 46px;

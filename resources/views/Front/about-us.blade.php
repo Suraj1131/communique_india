@@ -1,5 +1,5 @@
 ﻿@section('meta-header')
-@section('title', !empty($data->meta_title) ? $data->meta_title : 'Furnish My Nest')
+@section('title', !empty($data->meta_title) ? $data->meta_title : 'COMMUNIQUE INDIA')
 @section('meta_keywords', !empty($data->meta_keyword) ? $data->meta_keyword : '')
 @section('meta_description', !empty($data->meta_description) ? $data->meta_description : '')
 
@@ -41,7 +41,7 @@
     }
 
     .p-category a {
-        color: #d2042d !important;
+        color: #00aeef !important;
     }
 
     .c-name {
@@ -255,7 +255,7 @@
                                 <div class="col-md-6">
                                     <div class="pbminfotech-ele-fid-style-1">
                                         <div class="pbmit-fld-contents d-flex align-items-center">
-                                            <div class="pbmit-circle-outer" data-digit="87" data-fill="#d2042d"
+                                            <div class="pbmit-circle-outer" data-digit="87" data-fill="#00aeef"
                                                 data-emptyfill="" data-before="" data-after="<span>%</span>"
                                                 data-thickness="1" data-size="127">
                                                 <div class="pbmit-circle">
@@ -279,7 +279,7 @@
                                 <div class="col-md-6">
                                     <div class="pbminfotech-ele-fid-style-1">
                                         <div class="pbmit-fld-contents d-flex align-items-center">
-                                            <div class="pbmit-circle-outer" data-digit="89" data-fill="#d2042d"
+                                            <div class="pbmit-circle-outer" data-digit="89" data-fill="#00aeef"
                                                 data-emptyfill="" data-before="" data-after="<span>%</span>"
                                                 data-thickness="1" data-size="127">
                                                 <div class="pbmit-circle">

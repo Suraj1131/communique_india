@@ -1,12 +1,12 @@
 ﻿@section('meta-header')
-@section('title', !empty($data->meta_title) ? $data->meta_title : 'Furnish My Nest')
+@section('title', !empty($data->meta_title) ? $data->meta_title : 'COMMUNIQUE INDIA')
 @section('meta_keywords', !empty($data->meta_keyword) ? $data->meta_keyword : '')
 @section('meta_description', !empty($data->meta_description) ? $data->meta_description : '')
 
 @include ('Front.includes.header')
 <style>
     .pbmit-ele-portfolio:hover .pbmit-portfolio-title a {
-        color: #d2042d;
+        color: #00aeef;
     }
 
     .pbmit-ele-portfolio:hover .pbmit-port-cat a {
@@ -20,7 +20,7 @@
     }
 
     .pbmit-sortable-list a.pbmit-selected {
-        background: #d2042d;
+        background: #00aeef;
         color: #ffffff !important;
         text-align: center;
     }
@@ -147,6 +147,42 @@
 <!-- Contact Us Content End -->
 
 @include ('Front.includes.footer')
+
+<script>
+    jQuery(window).on('scroll', function() {
+                const $stickyHeader = jQuery('.sticky-header');
+                const isScrolled = jQuery(this).scrollTop() > 50;
+
+                if (isScrolled && !$stickyHeader.hasClass('is-visible')) {
+                    $stickyHeader
+                        .addClass('is-visible')
+                        .css({
+                            "position": "fixed",
+                            "top": "0",
+                            "left": "0",
+                            "right": "0",
+                            "z-index": "999",
+                            "background": "#000000",
+                            "margin": "0",
+                            "width": "100%",
+                            "box-shadow": "0 4px 12px rgba(0, 0, 0, 0.25)"
+                        })
+                        .fadeIn(200);
+
+                    $stickyHeader.find('.pbmit-header-content').css({
+                        'background-color': '#000000',
+                        'padding': '0 10px'
+                    });
+                    $stickyHeader.find('.site-navigation ul.navigation > li > a').css('color', '#fff');
+                    $stickyHeader.find('.site-branding .pbmit-bottom-left-corner').addClass('force-bottom');
+                    $stickyHeader.find('.pbmit-main-header-area > .container-fluid').css('padding', '0');
+                } else if (!isScrolled && $stickyHeader.hasClass('is-visible')) {
+                    $stickyHeader
+                        .removeClass('is-visible')
+                        .fadeOut(200);
+                }
+            });
+</script>
 
 <script>
     $(".portfolio").addClass("active");

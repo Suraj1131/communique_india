@@ -291,7 +291,7 @@ td {
 .card,
 .vendor-view-bottom-card {
   font-size: 12px;
-  border-top: 3px solid #d2042d96;
+  border-top: 3px solid #00aeef96;
   border-radius: 0.5rem;
 }
 .fas.fa-filter {
@@ -304,7 +304,7 @@ td {
 #sidebar-menu .menuitem-active .active {
   color: #fff;
   /* background: content-box; */
-  background-color: #d2042d;
+  background-color: #00aeef;
   margin: 0 10px;
   border-radius: 7px;
 }

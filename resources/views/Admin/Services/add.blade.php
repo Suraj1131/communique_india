@@ -1,5 +1,5 @@
 @section('meta_title')
-    Add Services | Furnish My Nest
+    Add Services | COMMUNIQUE INDIA
 @endsection
 @extends('Admin.Layouts.layout')
 @section('content')

@@ -281,7 +281,7 @@ class FrontHomeController extends Controller
         unset($input['_token']);
         $setting = General_setting::where('status', 'active')->orderBy('id', 'desc')->first();
         $details = [
-            'title' => 'Book A Consult - Furnish My Nest',
+            'title' => 'Book A Consult - COMMUNIQUE INDIA',
             'body' => 'New Book Consult mail  received',
             'table_data' => $input,
             'service_type' => $input['service_type'],

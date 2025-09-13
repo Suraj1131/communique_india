@@ -1,5 +1,5 @@
 @section('meta_title')
-    Add Testimonials | Furnish My Nest
+    Add Testimonials | COMMUNIQUE INDIA
 @endsection
 @extends('Admin.Layouts.layout')
 @section('content')

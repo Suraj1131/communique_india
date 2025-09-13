@@ -37,7 +37,7 @@
       data-aos-duration="1000">
       <h1 class="terms_heading">Privacy Policy
       </h1>
-      <p class="terms_desc">At Furnish My Nest, we respect your privacy and are committed to protecting the personal information you share with us.</p>
+      <p class="terms_desc">At COMMUNIQUE INDIA, we respect your privacy and are committed to protecting the personal information you share with us.</p>
     </div>
 
     <div class="mb-3" data-aos="fade-down"

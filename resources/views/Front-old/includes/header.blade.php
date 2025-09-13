@@ -4,7 +4,7 @@
 <head>
 	<meta charset="utf-8">
 	<meta http-equiv="x-ua-compatible" content="ie=edge">
-	<title>Furnish My Nest</title>
+	<title>COMMUNIQUE INDIA</title>
 	<meta name="robots" content="">
 	<meta name="description" content="">
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
@@ -57,7 +57,7 @@
 								<div class="site-branding">
 									<h1 class="site-title">
 										<a href="#">
-											<!-- <img class="logo-img" src="{{URL::asset('front/images/logo.svg')}}" alt="Furnish My Nest"> -->
+											<!-- <img class="logo-img" src="{{URL::asset('front/images/logo.svg')}}" alt="COMMUNIQUE INDIA"> -->
 											<h4>Logo</h4>
 										</a>
 									</h1>

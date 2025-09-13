@@ -81,7 +81,7 @@
              <div class="pbmit-footer-text-inner">
                  <div class="row">
                      <div class="col-md-12">
-                         <div class="pbmit-footer-copyright-text-area"> Copyright © 2024 <a href="#">Furnish My Nest</a>, All Rights Reserved.</div>
+                         <div class="pbmit-footer-copyright-text-area"> Copyright © 2024 <a href="#">COMMUNIQUE INDIA</a>, All Rights Reserved.</div>
                      </div>
                  </div>
              </div>

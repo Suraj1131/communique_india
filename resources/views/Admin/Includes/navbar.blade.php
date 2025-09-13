@@ -58,7 +58,8 @@
                 <img src="{{ !empty(App\Helpers\Helpers\Helper::getVisualImages()->mini_logo_image_path) && Storage::exists(App\Helpers\Helpers\Helper::getVisualImages()->mini_logo_image_path) ? url('/').Storage::url(App\Helpers\Helpers\Helper::getVisualImages()->mini_logo_image_path) : URL::asset('package_assets/images/logo.svg') }}" alt="{{ !empty(App\Helpers\Helpers\Helper::getVisualImages()->mini_logo_image_name) ? App\Helpers\Helpers\Helper::getVisualImages()->mini_logo_image_name : '' }}" height="22">
             </span>
             <span class="logo-lg text-dark fs-4 text-left ms-3">
-                <img src="{{ !empty(App\Helpers\Helpers\Helper::getVisualImages()->logo_image_path) && Storage::exists(App\Helpers\Helpers\Helper::getVisualImages()->logo_image_path) ? url('/').Storage::url(App\Helpers\Helpers\Helper::getVisualImages()->logo_image_path) : URL::asset('package_assets/images/logo.svg') }}" alt="{{ !empty(App\Helpers\Helpers\Helper::getVisualImages()->logo_image_name) ? App\Helpers\Helpers\Helper::getVisualImages()->logo_image_name : '' }}" height="40">
+                <!-- <img src="{{ !empty(App\Helpers\Helpers\Helper::getVisualImages()->logo_image_path) && Storage::exists(App\Helpers\Helpers\Helper::getVisualImages()->logo_image_path) ? url('/').Storage::url(App\Helpers\Helpers\Helper::getVisualImages()->logo_image_path) : URL::asset('package_assets/images/logo.svg') }}" alt="{{ !empty(App\Helpers\Helpers\Helper::getVisualImages()->logo_image_name) ? App\Helpers\Helpers\Helper::getVisualImages()->logo_image_name : '' }}" height="40"> -->
+                 <h1>LOGO</h1>
             </span>
         </a>
     </div>
@@ -109,12 +110,12 @@ $RolesPrivileges = App\Models\Master\Role_privilege::where('status', 'active')->
                                     <span>About Us </span>
                                 </a>
                             </li>
-                            <li class="service-list">
+                            <li class="service-list d-none">
                                 <a href="{{ url('admin/category') }}">
                                     <span>Portfolio Category </span>
                                 </a>
                             </li>
-                            <li class="service-list">
+                            <li class="service-list d-none">
                                 <a href="{{ url('admin/testimonials') }}">
                                     <span>Testimonials  </span>
                                 </a>
@@ -130,19 +131,19 @@ $RolesPrivileges = App\Models\Master\Role_privilege::where('status', 'active')->
                     </div>
 
                 </li>
-                <li class="Services">
+                <li class="Services d-none">
                     <a href="{{ url('admin/services') }}" class="d-flex">
                         <i class="mdi mdi-tools"></i>
                         <span> Services </span>
                     </a>
                 </li>
-                <li class="Portfolio">
+                <li class="Portfolio d-none">
                     <a href="{{ url('admin/portfolio') }}" class="d-flex">
                         <i class="mdi mdi-folder-account-outline"></i>
                         <span> Portfolio's </span>
                     </a>
                 </li>
-                <li class="Careers">
+                <li class="Careers d-none">
                     <a href="{{ url('admin/careers') }}" class="d-flex">
                         <i class="mdi mdi-briefcase-outline"></i>
                         <span> Careers </span>
@@ -154,7 +155,7 @@ $RolesPrivileges = App\Models\Master\Role_privilege::where('status', 'active')->
                         <span> Blogs </span>
                     </a>
                 </li>
-                <li class="Applicant">
+                <li class="Applicant d-none">
                     <a href="{{ url('admin/applicant') }}" class="d-flex">
                         <i class="mdi mdi-account-check-outline"></i>
                         <span> Career Applicant </span>
@@ -162,40 +163,12 @@ $RolesPrivileges = App\Models\Master\Role_privilege::where('status', 'active')->
                 </li>
 
                 @if(!empty($RolesPrivileges) && str_contains($RolesPrivileges, 'training_view'))
-                <li class="training">
+                <li class="training d-none">
                     <a href="{{ url('admin/contact') }}">
                         <i class="mdi mdi-contacts"></i>
                         <span>Contact Enquiry</span>
                     </a>
                 </li>
-                @endif
-
-                @if(!empty($RolesPrivileges) && str_contains($RolesPrivileges, 'system_users_view'))
-                {{-- <li class="system-user">
-                    <a href="#system-user" data-bs-toggle="collapse">
-                        <i class="mdi mdi-account-circle"></i>
-                        <span> System Users</span>
-                        <span class="menu-arrow"></span>
-                    </a>
-                    <div class="collapse" id="system-user">
-                        <ul class="nav-second-level">
-                            @if(!empty($RolesPrivileges) && str_contains($RolesPrivileges, 'user_view'))
-                            <li class="system-user-list">
-                                <a href="{{ url('admin/system-user') }}">
-                                    <span> System Users </span>
-                                </a>
-                            </li>
-                            @endif
-                            @if(!empty($RolesPrivileges) && str_contains($RolesPrivileges, 'role_privileges_view'))
-                            <li class="role-privileges">
-                                <a href="{{ url('/admin/roles-privileges') }}">
-                                    <span> Role Privileges </span>
-                                </a>
-                            </li>
-                            @endif
-                        </ul>
-                    </div>
-                </li> --}}
                 @endif
                 @if(!empty($RolesPrivileges) && str_contains($RolesPrivileges, 'settings_view'))
                 <li class="setting">
@@ -207,14 +180,14 @@ $RolesPrivileges = App\Models\Master\Role_privilege::where('status', 'active')->
                     <div class="collapse" id="setting">
                         <ul class="nav-second-level">
                             @if(!empty($RolesPrivileges) && str_contains($RolesPrivileges, 'general_setting_view'))
-                            <li class="general-setting">
+                            <li class="general-setting  d-none">
                                 <a href="{{ url('/admin/general-setting') }}">
                                     <span> General Settings</span>
                                 </a>
                             </li>
                             @endif
                             @if(!empty($RolesPrivileges) && str_contains($RolesPrivileges, 'visual_setting_view'))
-                            <li class="visual-setting">
+                            <li class="visual-setting d-none">
                                 <a href="{{ url('/admin/visual-setting') }}">
                                     <span> Visual Settings</span>
                                 </a>
@@ -234,44 +207,7 @@ $RolesPrivileges = App\Models\Master\Role_privilege::where('status', 'active')->
                     </div>
                 </li>
                 @endif
-                <li>
-                    <a href="#" data-bs-toggle="modal" data-bs-target="#supportModal">
-                        <i class="mdi mdi-headset"></i>
-                        <span> Application Support </span>
-                    </a>
-                </li>
             </ul>
-        </div>
-    </div>
-</div>
-
-
-<!-- Support modal -->
-<div class="modal fade" id="supportModal" tabindex="-1" aria-labelledby="supportModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered modal-lg"> 
-        <div class="modal-content">
-            <div class="modal-header text-white">
-                <h5 class="modal-title" id="supportModalLabel">Application Support Guide</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body" style="line-height: 1.8;">
-                <p>If you have any issues or concerns related to the project, they should be raised through our support
-                    ticket system.</p>
-                <h5><strong>Support Application URL:</strong></h5>
-                <p class="mb-0"><strong>Login Link:</strong> <a href="https://support.mplussoft.com/"
-                        target="_blank">https://support.mplussoft.com/</a></p>
-                <p><strong>Login ID:</strong> <br>
-                    <strong>Password:</strong> The password has been shared with your registered email ID. (If the password does not work, you can use the <a href="https://support.mplussoft.com/index.php/signin/request_reset_password" target="_blank">Forgot Password</a> option.)
-                </p>
-                <hr>
-                <h5><strong>Steps to Raise a Ticket:</strong></h5>
-                <ol>
-                    <li>Go to support application link and login your account.</li>
-                    <li>Go to ticket section in the menu and click on <strong>"Add ticket"</strong> button.</li>
-                    <li>Fill the ticket form with necessary details and submit.</li>
-                    <li>You can view all raised tickets with their status.</li>
-                </ol>
-            </div>
         </div>
     </div>
 </div>

@@ -64,7 +64,7 @@
 									<h2 class="pbmit-title">A Culture That Inspires Creativity</h2>
 								</div>
 								<div class="about-five-content">
-									<p>At Furnish My Nest, our company culture is built on passion, innovation, and collaboration. We believe that great design begins with a strong team—one that supports, challenges, and grows together.</p>
+									<p>At COMMUNIQUE INDIA, our company culture is built on passion, innovation, and collaboration. We believe that great design begins with a strong team—one that supports, challenges, and grows together.</p>
 									<p>We foster an open, inclusive environment where ideas are encouraged, and creativity thrives. From brainstorming design concepts to celebrating project milestones, our culture is one that values people just as much as the spaces we create.</p>
 									
 								</div>
@@ -79,7 +79,7 @@
 			<div class="container">
 
 				<div class="pbmit-heading-subheading animation-style2">
-					<h4 class="pbmit-subtitle">Careers at Furnish My Nest</h4>
+					<h4 class="pbmit-subtitle">Careers at COMMUNIQUE INDIA</h4>
 					<h2 class="pbmit-title">Apply Now and Shape the Future of Interior Design</h2>
 
 				</div>

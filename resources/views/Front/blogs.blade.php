@@ -1,12 +1,12 @@
 ﻿@section('meta-header')
-@section('title', !empty($data->meta_title) ? $data->meta_title : 'Furnish My Nest')
+@section('title', !empty($data->meta_title) ? $data->meta_title : 'COMMUNIQUE INDIA')
 @section('meta_keywords', !empty($data->meta_keyword) ? $data->meta_keyword : '')
 @section('meta_description', !empty($data->meta_description) ? $data->meta_description : '')
  
 @include ("Front.includes.header")
 		<style>
 			.pbmit-ele-blog:hover .pbmit-post-title a {
-				color: #d2042d;
+				color: #00aeef;
 			}
 		</style>
 		<!-- Title Bar -->

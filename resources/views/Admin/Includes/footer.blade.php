@@ -5,7 +5,7 @@
             <div class="col-md-6">
                 <script>
                     document.write(new Date().getFullYear())
-                </script> &copy; Furnish My Nest | Design by - <a style="color: #7c787d !important; font-weight: 500" target="_blank" href="https://www.mplussoft.com/">Mplussoft</a>
+                </script> &copy; COMMUNIQUE INDIA 
             </div>
 
         </div>

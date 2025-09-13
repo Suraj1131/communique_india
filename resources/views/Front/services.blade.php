@@ -1,5 +1,5 @@
 ﻿@section('meta-header')
-@section('title', !empty($service_details->meta_title) ? $service_details->meta_title : 'Furnish My Nest')
+@section('title', !empty($service_details->meta_title) ? $service_details->meta_title : 'COMMUNIQUE INDIA')
 @section('meta_keywords', !empty($service_details->meta_keyword) ? $service_details->meta_keyword : '')
 @section('meta_description', !empty($service_details->meta_description) ? $service_details->meta_description : '')
 
@@ -15,11 +15,11 @@
     }
 
     .all-post-list ul li a.active {
-        color: #d2042d;
+        color: #00aeef;
     }
 
     .accordion-button:not(.collapsed) .pbmit-accordion-title {
-        color: #d2042d;
+        color: #00aeef;
     }
     .pbmit-accordion-icon-opened {
     display: none;
@@ -184,7 +184,7 @@
                                     <div class="col-md-4">
                                         <div class="pbminfotech-ele-fid-style-3">
                                             <div class="pbmit-fld-contents">
-                                                <div class="pbmit-circle-outer" data-digit="87" data-fill="#d2042d"
+                                                <div class="pbmit-circle-outer" data-digit="87" data-fill="#00aeef"
                                                     data-emptyfill="" data-before="" data-after="<span>%</span>"
                                                     data-thickness="1.5" data-size="153">
                                                     <div class="pbmit-circle">
@@ -210,7 +210,7 @@
                                     <div class="col-md-4">
                                         <div class="pbminfotech-ele-fid-style-3">
                                             <div class="pbmit-fld-contents">
-                                                <div class="pbmit-circle-outer" data-digit="57" data-fill="#d2042d"
+                                                <div class="pbmit-circle-outer" data-digit="57" data-fill="#00aeef"
                                                     data-emptyfill="" data-before="" data-after="<span>%</span>"
                                                     data-thickness="1.5" data-size="153">
                                                     <div class="pbmit-circle">
@@ -236,7 +236,7 @@
                                     <div class="col-md-4">
                                         <div class="pbminfotech-ele-fid-style-3">
                                             <div class="pbmit-fld-contents">
-                                                <div class="pbmit-circle-outer" data-digit="99" data-fill="#d2042d"
+                                                <div class="pbmit-circle-outer" data-digit="99" data-fill="#00aeef"
                                                     data-emptyfill="" data-before="" data-after="<span>%</span>"
                                                     data-thickness="1.5" data-size="153">
                                                     <div class="pbmit-circle">

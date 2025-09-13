@@ -1,4 +1,4 @@
-@section('meta_title') Add Blogs | Furnish My Nest  @endsection
+@section('meta_title') Add Blogs | COMMUNIQUE INDIA  @endsection
 @extends('Admin.Layouts.layout')
 @section('content')
 <div class="content-page">

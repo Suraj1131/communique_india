@@ -22,8 +22,8 @@ class MailForgetPasswordLink extends Mailable
 
     public function build()
     {
-        return $this->subject('Furnish My Nest | Change Password !')
-        ->from($address = 'noreply@wemarketresearch.com', $name = "Furnish My Nest")
+        return $this->subject('COMMUNIQUE INDIA | Change Password !')
+        ->from($address = 'noreply@wemarketresearch.com', $name = "COMMUNIQUE INDIA")
         ->view('Admin.Mails.mailToUserForgetPasswordLink');
     }
 }

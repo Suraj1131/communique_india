@@ -1036,7 +1036,7 @@ body {
     border-color: var(--pbmit-white-color);
   }
   .header-style-9 .pbmit-header-search-btn a:hover {
-    border-color: #d2042d;
+    border-color: #00aeef;
   }
   /*=== Section-Padding ===*/
   .section-xl {
@@ -4385,11 +4385,11 @@ body {
     min-height: 1px;
     vertical-align: top;
     position: relative;
-    margin: 0 10px;
+    margin: 0 30px;
   }
   .site-navigation ul.navigation > li.active > a,
   .site-navigation ul.navigation > li > a:hover {
-    color: #d2042d !important;
+    color: #00aeef !important;
   }
   .main-menu .navigation > li > ul,
   .main-menu .navigation > li > ul > li > ul {
@@ -4401,7 +4401,7 @@ body {
     border-radius: 10px;
     z-index: 100;
     visibility: hidden;
-    border-top: 3px solid #d2042d;
+    border-top: 3px solid #00aeef;
     background-color: #ffffff;
     opacity: 0;
     -webkit-box-shadow: 0 0 60px 0 rgb(53 57 69 / 15%);
@@ -4468,7 +4468,7 @@ body {
     display: none;
   }
   .main-menu .navigation > li > ul li.active > a {
-    color: #d2042d !important;
+    color: #00aeef !important;
   }
   .site-header .pbmit-social-links li {
     float: left;
@@ -4521,7 +4521,7 @@ body {
   }
   .header-style-1 {
     position: relative;
-    margin: 10px 10px 0;
+    /* margin: 10px 10px 0; */
   }
   .header-style-1 .pbmit-main-header-area > .container-fluid {
     max-width: none;
@@ -4549,7 +4549,7 @@ body {
     line-height: 50px;
     font-weight: 400;
     font-family: "pbminfotech-base-icons";
-    background-color: #d2042d;
+    background-color: #00aeef;
     color: var(--pbmit-white-color);
     border-radius: 50%;
     text-align: center;
@@ -4558,9 +4558,9 @@ body {
   .header-style-1 .pbmit-slider-area {
     max-width: 100%;
     overflow: hidden;
-    border-radius: 20px;
+    /* border-radius: 20px; */
   }
-  .pbmit-slider-one .pbmit-slider-dots-corner {
+  /* .pbmit-slider-one .pbmit-slider-dots-corner {
     position: absolute;
     width: 200px;
     height: 100px;
@@ -4570,7 +4570,7 @@ body {
     display: block;
     border-radius: 20px 0 0;
     z-index: 1;
-  }
+  } */
   .header-style-1 .pbmit-slider-dots-corner .pbmit-top-right-corner {
     top: -24px;
     right: 0px;
@@ -4748,7 +4748,7 @@ body {
     font-weight: 400;
     font-family: "pbminfotech-base-icons";
     background-color: var(--pbmit-light-color-3);
-    color: #d2042d;
+    color: #00aeef;
     border-radius: 50%;
     text-align: center;
     margin-right: 10px;
@@ -4851,10 +4851,10 @@ body {
   }
   /*=== Title Bar ===*/
   .pbmit-title-bar-wrapper {
-    margin: 10px 10px 0;
+    /* margin: 10px 10px 0; */
     max-width: 100%;
     overflow: hidden;
-    border-radius: 20px;
+    /* border-radius: 20px; */
   }
   /*=== Banner Slider ===*/
   .pbmit-slider-two {

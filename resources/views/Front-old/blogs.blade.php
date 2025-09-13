@@ -60,7 +60,7 @@
 											</div>
 											<div class="pbmit-meta-author pbmit-meta-line">
 												<span class="pbmit-post-author">
-													<i class="pbmit-base-icon-user-3"></i><span>By</span>Furnish My Nest
+													<i class="pbmit-base-icon-user-3"></i><span>By</span>COMMUNIQUE INDIA
 												</span>
 											</div>
 										</div>
@@ -101,7 +101,7 @@
 											</div>
 											<div class="pbmit-meta-author pbmit-meta-line">
 												<span class="pbmit-post-author">
-													<i class="pbmit-base-icon-user-3"></i><span>By</span>Furnish My Nest
+													<i class="pbmit-base-icon-user-3"></i><span>By</span>COMMUNIQUE INDIA
 												</span>
 											</div>
 										</div>
@@ -142,7 +142,7 @@
 											</div>
 											<div class="pbmit-meta-author pbmit-meta-line">
 												<span class="pbmit-post-author">
-													<i class="pbmit-base-icon-user-3"></i><span>By</span>Furnish My Nest
+													<i class="pbmit-base-icon-user-3"></i><span>By</span>COMMUNIQUE INDIA
 												</span>
 											</div>
 										</div>
@@ -183,7 +183,7 @@
 											</div>
 											<div class="pbmit-meta-author pbmit-meta-line">
 												<span class="pbmit-post-author">
-													<i class="pbmit-base-icon-user-3"></i><span>By</span>Furnish My Nest
+													<i class="pbmit-base-icon-user-3"></i><span>By</span>COMMUNIQUE INDIA
 												</span>
 											</div>
 										</div>
@@ -224,7 +224,7 @@
 											</div>
 											<div class="pbmit-meta-author pbmit-meta-line">
 												<span class="pbmit-post-author">
-													<i class="pbmit-base-icon-user-3"></i><span>By</span>Furnish My Nest
+													<i class="pbmit-base-icon-user-3"></i><span>By</span>COMMUNIQUE INDIA
 												</span>
 											</div>
 										</div>
@@ -265,7 +265,7 @@
 											</div>
 											<div class="pbmit-meta-author pbmit-meta-line">
 												<span class="pbmit-post-author">
-													<i class="pbmit-base-icon-user-3"></i><span>By</span>Furnish My Nest
+													<i class="pbmit-base-icon-user-3"></i><span>By</span>COMMUNIQUE INDIA
 												</span>
 											</div>
 										</div>

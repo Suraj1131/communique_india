@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="utf-8" />
-    <title>Furnish My Nest | Forgot Password</title>
+    <title>COMMUNIQUE INDIA | Forgot Password</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta content="" name="description" />
     <meta content="" name="author" />
@@ -40,7 +40,8 @@
                             <img src="{{URL::asset('package_assets/images/logo.png')}}" alt="" height="75" class="mx-auto mb-4">
                         </a> --}}
                         <a href="{{url('admin')}}">
-                            <img src="{{ !empty($getVisualImages->logo_image_path) ? url('/').Storage::url($getVisualImages->logo_image_path) : asset('package_assets/images/logo.svg') }}" alt="{{ !empty($getVisualImages->logo_image_name) ? url('/').Storage::url($getVisualImages->logo_image_name) : '' }}" height="65" class="mx-auto mb-4 login-logo">
+                            <h1>LOGO</h1>
+                            <!-- <img src="{{ !empty($getVisualImages->logo_image_path) ? url('/').Storage::url($getVisualImages->logo_image_path) : asset('package_assets/images/logo.svg') }}" alt="{{ !empty($getVisualImages->logo_image_name) ? url('/').Storage::url($getVisualImages->logo_image_name) : '' }}" height="65" class="mx-auto mb-4 login-logo"> -->
                         </a>
                     </div>
                     <div class="card">

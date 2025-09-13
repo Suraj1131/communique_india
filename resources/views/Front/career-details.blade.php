@@ -1,5 +1,5 @@
 ﻿@section('meta-header')
-@section('title', !empty($career_data->meta_title) ? $career_data->meta_title : 'Furnish My Nest')
+@section('title', !empty($career_data->meta_title) ? $career_data->meta_title : 'COMMUNIQUE INDIA')
 @section('meta_keywords', !empty($career_data->meta_keyword) ? $career_data->meta_keyword : '')
 @section('meta_description', !empty($career_data->meta_description) ? $career_data->meta_description : '')
  

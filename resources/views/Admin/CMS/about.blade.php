@@ -1,5 +1,5 @@
 @section('meta_title')
-    About Us | Furnish My Nest
+    About Us | COMMUNIQUE INDIA
 @endsection
 @extends('Admin.Layouts.layout')
 @section('content')
