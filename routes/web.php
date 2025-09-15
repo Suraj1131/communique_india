@@ -229,6 +229,7 @@ Route::view('/cookie-policy', 'Front.cookie-policy');
 Route::view('/shipping-policy', 'Front.shipping-policy');
 Route::view('/cancellation-policy', 'Front.cancellation-policy');
 Route::view('/work-details', 'Front.work-details');
+Route::view('/admin/add-work', 'Admin.CMS.add-work');
 
 // Front routes
 
